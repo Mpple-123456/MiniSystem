@@ -1,0 +1,31 @@
+{
+  "kind": "services",
+  "name": "服务禁用清单",
+  "note": "Start 改为 4（禁用）。high 项有明确副作用，按需选择。可复制到 custom/ 目录增删改。",
+  "items": [
+    { "name": "DiagTrack",         "desc": "连接用户体验和遥测（数据收集）",   "risk": "low" },
+    { "name": "dmwappushservice",  "desc": "设备管理 WAP 推送（遥测相关）",    "risk": "low" },
+    { "name": "diagnosticshub.standardcollector.service", "desc": "诊断中心标准收集器", "risk": "low" },
+    { "name": "MapsBroker",        "desc": "下载地图管理器（用地图应用则保留）", "risk": "low" },
+    { "name": "lfsvc",             "desc": "地理定位服务",                     "risk": "low" },
+    { "name": "Fax",               "desc": "传真",                             "risk": "low" },
+    { "name": "RetailDemo",        "desc": "零售演示服务",                     "risk": "low" },
+    { "name": "WalletService",     "desc": "钱包服务",                         "risk": "low" },
+    { "name": "WMPNetworkSvc",     "desc": "WMP 网络共享",                     "risk": "low" },
+    { "name": "SEMgrSvc",          "desc": "支付和 NFC 管理器",                "risk": "low" },
+    { "name": "PhoneSvc",          "desc": "电话服务",                         "risk": "low" },
+    { "name": "TapiSrv",           "desc": "微软电话 API",                     "risk": "low" },
+    { "name": "WpcMonSvc",         "desc": "家长控制",                         "risk": "low" },
+    { "name": "RemoteRegistry",    "desc": "远程注册表（安全面收敛）",         "risk": "low" },
+    { "name": "RemoteAccess",      "desc": "路由和远程访问",                   "risk": "low" },
+    { "name": "TrkWks",            "desc": "分布式链接跟踪客户端",             "risk": "medium" },
+    { "name": "XblAuthManager",    "desc": "Xbox Live 身份验证（玩 Xbox 游戏需保留）", "risk": "medium" },
+    { "name": "XblGameSave",       "desc": "Xbox Live 游戏存档",               "risk": "medium" },
+    { "name": "XboxGipSvc",        "desc": "Xbox 配件管理",                    "risk": "medium" },
+    { "name": "XboxNetApiSvc",     "desc": "Xbox Live 网络",                   "risk": "medium" },
+    { "name": "SysMain",           "desc": "SysMain 预取（机械硬盘建议保留）", "risk": "medium" },
+    { "name": "WerSvc",            "desc": "Windows 错误报告",                 "risk": "low" },
+    { "name": "wisvc",             "desc": "Windows Insider 计划",             "risk": "low" },
+    { "name": "WSearch",           "desc": "Windows 搜索（禁用后系统搜索不可用）", "risk": "high" }
+  ]
+}

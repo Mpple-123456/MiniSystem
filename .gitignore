@@ -1,0 +1,11 @@
+# runtime artifacts
+mount/
+backup/
+logs/
+tools/
+*.wim
+*.esd
+*.swm
+
+# workspace-local data
+.workbuddy/

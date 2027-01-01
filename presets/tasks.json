@@ -1,0 +1,25 @@
+{
+  "kind": "tasks",
+  "name": "计划任务清理清单",
+  "note": "items.name 匹配 Windows\\System32\\Tasks 下的任务文件名（不含扩展名）。可复制到 custom/ 目录增删改。",
+  "items": [
+    { "name": "Consolidator",   "desc": "CEIP 遥测整合（Customer Experience Improvement）", "risk": "low" },
+    { "name": "UsbCeip",        "desc": "USB CEIP 遥测",        "risk": "low" },
+    { "name": "KernelCeipTask", "desc": "内核 CEIP 遥测",       "risk": "low" },
+    { "name": "QueueReporting", "desc": "CEIP 队列报告",        "risk": "low" },
+    { "name": "ProgramDataUpdater", "desc": "CEIP 程序数据收集", "risk": "low" },
+    { "name": "Microsoft Compatibility Appraiser", "desc": "兼容性遥测（CompatTelRunner）", "risk": "low" },
+    { "name": "Microsoft-Windows-DiskDiagnosticDataCollector", "desc": "磁盘诊断数据收集", "risk": "low" },
+    { "name": "MapsToastTask",  "desc": "地图弹窗提示",         "risk": "low" },
+    { "name": "MapsUpdateTask", "desc": "地图更新（用地图应用则保留）", "risk": "low" },
+    { "name": "XblGameSaveTask", "desc": "Xbox 存档任务",       "risk": "low" },
+    { "name": "FamilySafetyMonitor", "desc": "家庭安全监控",    "risk": "low" },
+    { "name": "FamilySafetyRefresh", "desc": "家庭安全刷新",    "risk": "low" },
+    { "name": "MicrosoftEdgeUpdateTaskMachineCore", "desc": "Edge 更新核心任务", "risk": "medium" },
+    { "name": "MicrosoftEdgeUpdateTaskMachineUA",   "desc": "Edge 更新按需任务", "risk": "medium" },
+    { "name": "MicrosoftEdgeUpdateTaskMachineSCM",  "desc": "Edge 更新 SCM 触发", "risk": "medium" },
+    { "name": "StartupAppTask", "desc": "启动应用通知弹窗",     "risk": "low" },
+    { "name": "ProactiveScan",  "desc": "主动扫描诊断",         "risk": "medium" },
+    { "name": "SvcCptServices", "desc": "云诊断服务任务",       "risk": "medium" }
+  ]
+}
